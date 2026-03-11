@@ -1,0 +1,5 @@
+{
+  "name": "Jenab Chamber Receipt Generator",
+  "description": "Generate professional rent receipts for Jenab Chamber by uploading tenant data from Excel. Features automatic receipt numbering and monthly date setting.",
+  "requestFramePermissions": []
+}
